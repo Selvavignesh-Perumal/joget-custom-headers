@@ -1,0 +1,29 @@
+[
+    {
+        "title" : "Joget Custom Headers Settings",
+        "properties" : [{
+            "name": "enabled",
+            "label": "Enable this plugin?",
+            "type": "checkbox",
+            "value": "false",
+            "options": [{
+                "value": "true",
+                "label": ""
+            }]
+        }, {
+            "name" : "headersMappings",
+            "label" : "Custom headers",
+            "type" : "grid",
+            "columns"   : [{
+                "key"   : "headerKey",
+                "label" : "Header Name",
+                "required": "True"
+            }, {
+                "key"   : "headerValue",
+                "label" : "Header Value",
+                "required": "True"
+            }]
+        }]
+    }
+]
+
