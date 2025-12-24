@@ -1,26 +1,7 @@
 # Description
 
-This repo consists of several plugins to demo the new plugin types added in DX 8.2.
+This joget custom header plugin use to modify the headers of network responses.
 
-## Web Filter Plugins
-- SampleHeaderFilter
-- SampleWebFilterPlugin
-- SampleLoginFormEncryption
-
-## UI HTML Injector Plugins
-- SampleChatUiHtmlInjector
-- SampleLogUrlUiHtmlInjector
-
-## Console Page Plugin
-- SampleConsolePagePlugin
-
-## System Configurable Plugin
-- SampleWebFilterPlugin
-
-## Activation Aware Plugin
-- SampleHeaderFilter
-- SampleWebFilterPlugin
-- SampleLoginFormEncryption
 
 # Getting Help
 
